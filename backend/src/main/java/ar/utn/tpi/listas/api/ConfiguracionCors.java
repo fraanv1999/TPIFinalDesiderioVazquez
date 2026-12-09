@@ -9,7 +9,7 @@ import org.springframework.web.cors.CorsConfiguration;
 import org.springframework.web.cors.CorsConfigurationSource;
 import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 
-/** El frontend corre en otro origen (Vite en desarrollo, static site en Render). Lo aplica Spring Security. */
+/** El frontend corre en otro origen (Vite en desarrollo). Lo aplica Spring Security. */
 @Configuration
 public class ConfiguracionCors {
 

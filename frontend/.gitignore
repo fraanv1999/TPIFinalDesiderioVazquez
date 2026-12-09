@@ -7,7 +7,7 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-# Dependencias y build (Render construye el sitio con npm run build)
+# Dependencias y build 
 node_modules
 dist
 dist-ssr

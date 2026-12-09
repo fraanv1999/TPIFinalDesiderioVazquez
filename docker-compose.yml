@@ -1,4 +1,4 @@
-# Base de datos y backend en local, igual que en Render:
+# Base de datos y backend en local:
 #   docker compose up --build
 # La API queda en http://localhost:8080. El frontend se corre aparte con npm run dev.
 

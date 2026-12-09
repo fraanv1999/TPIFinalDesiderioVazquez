@@ -1,6 +1,5 @@
 # Imagen del backend. Se construye desde la raíz del repo porque el jar incluye database/*.sql:
 #   docker build -f backend/Dockerfile .
-# Render no tiene runtime Java nativo: el servicio se despliega con esta imagen (ver render.yaml).
 
 FROM maven:3.9-eclipse-temurin-17 AS build
 WORKDIR /app

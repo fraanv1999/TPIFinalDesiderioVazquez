@@ -77,7 +77,6 @@ flowchart LR
 ├── docs/              documentación
 ├── docker-compose.yml PostgreSQL + backend en local
 ├── railway.json       despliegue de la API en Railway
-└── render.yaml        despliegue alternativo en Render
 ```
 
 ## Instalación
@@ -190,4 +189,3 @@ El frontend se corre igual que arriba.
 
 Si la API termina con `Connection refused`, faltan las variables `DB_*` o el servicio de PostgreSQL no se llama `Postgres` (el nombre tiene que coincidir con el de las referencias `${{...}}`).
 
-`render.yaml` queda como alternativa para desplegar en Render (**New → Blueprint**).

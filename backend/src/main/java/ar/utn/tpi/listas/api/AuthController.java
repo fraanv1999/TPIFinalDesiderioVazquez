@@ -17,7 +17,7 @@ public class AuthController {
         return new Usuario(usuario.id(), usuario.nombre(), usuario.email(), usuario.rol().name());
     }
 
-    /** Público: lo consulta Render para saber si el servicio está vivo. */
+    /** Público: lo consulta para saber si el servicio está operativo. */
     @GetMapping("/api/salud")
     public Map<String, String> salud() {
         return Map.of("estado", "ok");
